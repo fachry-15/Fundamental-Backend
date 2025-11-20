@@ -1,0 +1,27 @@
+{
+  "name": "music-app-consumer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint ./src"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "airbnb": "^0.0.2",
+    "amqplib": "^0.10.8",
+    "dotenv": "^16.5.0",
+    "nodemailer": "^7.0.3",
+    "pg": "^8.16.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.28.0",
+    "eslint": "^7.32.0",
+    "eslint-config-airbnb-base": "^14.2.1",
+    "eslint-plugin-import": "^2.24.2",
+    "globals": "^16.2.0"
+  }
+}
